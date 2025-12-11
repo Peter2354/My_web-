@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subject Registration System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="sidebar">
+        <h2>Student Dashboard</h2>
+        <ul>
+            <li><a href="dashboard.html" id="dashboard-link">Dashboard</a></li>
+            <li><a href="profile.html" id="profile-link">Profile</a></li>
+            <li><a href="#" id="courses-link" class="active">Courses</a></li>
+            
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <div class="header">
+            <h1>Subject Registration System</h1>
+            <div class="user-info">
+                <div class="user-avatar">JD</div>
+                <span>John Doe</span>
+            </div>
+        </div>
+
+        <!-- Combined Academic and Registration Status Table -->
+        <div class="info-section">
+            <h2>Academic & Registration Information</h2>
+            <table class="info-table">
+                <thead>
+                    <tr>
+                        <th>Student ID</th>
+                        <th>Program</th>
+                        <th>Year</th>
+                        <th>Intake</th>
+                        <th>Syllabus</th>
+                        <th>Status</th>
+                        <th>Registration Period</th>
+                        <th>Registered Units</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>220041</td>
+                        <td>BSc Computer Science</td>
+                        <td>2nd Year</td>
+                        <td>April 2024</td>
+                        <td>ICS-2025</td>
+                        <td><span class="status-open">Open</span></td>
+                        <td>April 1 - April 30, 2024</td>
+                        <td><span id="registered-count">4</span> of 6</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Registration View -->
+        <div class="registration-container">
+            <h1>Subject Registration</h1>
+            
+            <div class="unit-details">
+                <h3>Unit Details: <span id="selected-unit-name">All Units</span></h3>
+                <p>Select units from available subjects and register them. Your registered subjects will appear in the table below.</p>
+            </div>
+            
+            <div class="registration-controls">
+                <div class="view-toggle">
+                    <button class="toggle-btn active" id="view-registered">Registered Subjects</button>
+                    <button class="toggle-btn" id="view-available">Available Subjects</button>
+                </div>
+                
+                <div class="action-buttons">
+                    <button class="btn btn-success" id="register-btn">Register Selected</button>
+                    <button class="btn btn-danger" id="drop-btn">Drop Selected</button>
+                    <button class="btn btn-primary" id="submit-registration">Submit Registration</button>
+                </div>
+            </div>
+            
+            <h2 id="table-title">Registered Subjects</h2>
+            
+            <table class="subjects-table" id="subjects-table">
+                <thead>
+                    <tr>
+                        <th><input type="checkbox" id="select-all"></th>
+                        <th>Subject Code</th>
+                        <th>Subject Name</th>
+                        <th>Year</th>
+                        <th>Semester</th>
+                        <th>Status</th>
+                        <th>Lecturer</th>
+                    </tr>
+                </thead>
+                <tbody id="subjects-body">
+                    <!-- Subjects will be populated by JavaScript -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

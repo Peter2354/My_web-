@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>My Profile</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="sidebar">
+    <h2>Student Dashboard</h2>
+    <ul>
+      <li><a href="profile.html" class="active">Profile</a></li>
+      <li><a href="registration.html">Registration</a></li>
+   
+    </ul>
+  </div>
+
+  <div class="main-wrapper">
+    <h1>My Profile</h1>
+
+    <!-- Profile section -->
+    <div class="profile-section">
+      <!-- Left: Single Profile Image -->
+      <div class="profile-image">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Profile Picture" class="profile-img">
+        <h3>John Doe</h3>
+        <p>Computer Science Student</p>
+      </div>
+
+      <!-- Right: Profile Details Table -->
+      <div class="profile-info">
+        <table>
+          <tr><th>Student No</th><td><input type="text" value="220041"></td></tr>
+          <tr><th>Surname</th><td><input type="text" value="Doe"></td></tr>
+          <tr><th>Other Names</th><td><input type="text" value="John"></td></tr>
+          <tr><th>Email</th><td><input type="email" value="john.doe@cresthill.edu"></td></tr>
+          <tr><th>Phone Number</th><td><input type="text" value="0723-456-789"></td></tr>
+          <tr><th>Address</th><td><input type="text" value="123 Main St, Anytown, USA"></td></tr>
+          <tr><th>Date of Birth</th><td><input type="text" value="15th March, 2002"></td></tr>
+          <tr><th>Nationality</th><td><input type="text" value="Kenyan"></td></tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- Academic Programmes Table -->
+    <div class="academic-section">
+      <h2>Academic Programmes</h2>
+      <table class="academic-table">
+        <tr>
+          <th>Program</th>
+          <th>Syllabus</th>
+          <th>Status</th>
+          <th>Intake</th>
+          <th>Year</th>
+        </tr>
+        <tr>
+          <td><input type="text" value="Computer Science"></td>
+          <td><input type="text" value="ICS-2025"></td>
+          <td><span class="status-badge status-open">Active</span></td>
+          <td><input type="text" value="April 2024"></td>
+          <td><input type="text" value="2nd Year"></td>
+        </tr>
+      </table>
+    </div>
+    
+    <div class="action-buttons">
+      <button class="btn btn-secondary" id="cancel-btn">Cancel</button>
+      <button class="btn btn-primary" id="save-btn">Save Changes</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
